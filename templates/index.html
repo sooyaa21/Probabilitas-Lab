@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probabilitas Lab | Simulator Distribusi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">P</div>
+                <div>
+                    <h2>Probabilitas Lab</h2>
+                    <span>Statistical Simulator</span>
+                </div>
+            </div>
+
+            <div class="sidebar-label">MENU UTAMA</div>
+            <a href="#beranda" class="nav-link active">⌂ Beranda</a>
+            <a href="#diskrit" class="nav-link">▦ Probabilitas Diskrit</a>
+            <a href="#kontinu" class="nav-link">◉ Probabilitas Kontinu</a>
+
+            <div class="sidebar-info">
+                <div class="info-icon">✦</div>
+                <h3>Belajar Probabilitas</h3>
+                <p>Pelajari distribusi probabilitas melalui simulasi dan perhitungan interaktif.</p>
+            </div>
+
+            <div class="sidebar-footer">
+                <span>PROBABILITAS LAB</span>
+                <small>Educational Web Application</small>
+            </div>
+        </aside>
+
+        <main class="main-content" id="beranda">
+
+            <header class="topbar">
+                <div>
+                    <span class="breadcrumb">Dashboard / Simulator</span>
+                    <h1>Simulator Distribusi Probabilitas</h1>
+                    <p>Hitung dan pahami berbagai distribusi probabilitas dengan mudah.</p>
+                </div>
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    Simulator Aktif
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <div class="welcome-content">
+                    <span class="eyebrow">WELCOME TO PROBABILITAS LAB</span>
+                    <h2>Eksplorasi Probabilitas<br>Menjadi Lebih Mudah.</h2>
+                    <p>
+                        Gunakan berbagai kalkulator distribusi untuk menghitung
+                        peluang, memahami rumus, dan melihat hasil simulasi
+                        secara langsung.
+                    </p>
+                    <a href="#diskrit" class="primary-button">Mulai Simulasi <span>→</span></a>
+                </div>
+                <div class="welcome-visual">
+                    <div class="visual-circle circle-one"></div>
+                    <div class="visual-circle circle-two"></div>
+                    <div class="visual-symbol">P(X)</div>
+                    <div class="visual-caption">PROBABILITY<br>SIMULATION</div>
+                </div>
+            </section>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-icon">▦</span>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Distribusi Diskrit</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">◉</span>
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Kalkulator Kontinu</div>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">∑</span>
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">Total Kalkulator</div>
+                </div>
+            </section>
+
+            <section class="calculator-section" id="diskrit">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-tag">01 / DISCRETE</span>
+                        <h2>Probabilitas Diskrit</h2>
+                        <p>Distribusi untuk variabel acak yang memiliki nilai terhitung.</p>
+                    </div>
+                    <span class="category-count">4 Kalkulator</span>
+                </div>
+
+                <div class="calculator-grid">
+
+                    <button class="calculator-card" data-kind="binomial">
+                        <div class="card-top">
+                            <span class="card-icon purple">B</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Binomial</h3>
+                        <p>Menghitung peluang keberhasilan dalam sejumlah percobaan tetap.</p>
+                        <div class="card-formula">P(X = k) = C(n,k) pᵏ (1-p)ⁿ⁻ᵏ</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="geometric">
+                        <div class="card-top">
+                            <span class="card-icon blue">G</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Geometrik</h3>
+                        <p>Menghitung peluang keberhasilan pertama pada percobaan tertentu.</p>
+                        <div class="card-formula">P(X = k) = (1-p)ᵏ⁻¹ p</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="hypergeometric">
+                        <div class="card-top">
+                            <span class="card-icon orange">H</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Hipergeometrik</h3>
+                        <p>Menghitung peluang pengambilan sampel tanpa pengembalian.</p>
+                        <div class="card-formula">P(X=k) = C(K,k) C(N-K,n-k) / C(N,n)</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="poisson">
+                        <div class="card-top">
+                            <span class="card-icon green">P</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Poisson</h3>
+                        <p>Menghitung peluang banyaknya kejadian dalam interval tertentu.</p>
+                        <div class="card-formula">P(X=k) = (e⁻λ λᵏ) / k!</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                </div>
+            </section>
+
+            <section class="calculator-section" id="kontinu">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-tag">02 / CONTINUOUS</span>
+                        <h2>Probabilitas Kontinu</h2>
+                        <p>Distribusi untuk variabel acak yang dapat memiliki nilai dalam suatu interval.</p>
+                    </div>
+                    <span class="category-count">5 Kalkulator</span>
+                </div>
+
+                <div class="calculator-grid">
+
+                    <button class="calculator-card" data-kind="uniform">
+                        <div class="card-top">
+                            <span class="card-icon purple">U</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Uniform</h3>
+                        <p>Setiap nilai dalam rentang memiliki kepadatan peluang yang sama.</p>
+                        <div class="card-formula">f(x) = 1 / (b-a)</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="normal">
+                        <div class="card-top">
+                            <span class="card-icon blue">N</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Normal</h3>
+                        <p>Menghitung peluang berdasarkan kurva lonceng normal.</p>
+                        <div class="card-formula">X ~ N(μ, σ²)</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="standard_normal">
+                        <div class="card-top">
+                            <span class="card-icon orange">Z</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Normal Standar</h3>
+                        <p>Menghitung peluang menggunakan nilai Z dengan rata-rata nol.</p>
+                        <div class="card-formula">Z = (X - μ) / σ</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="gamma">
+                        <div class="card-top">
+                            <span class="card-icon green">Γ</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Gamma</h3>
+                        <p>Memodelkan waktu tunggu hingga sejumlah kejadian terjadi.</p>
+                        <div class="card-formula">f(x) = xᵅ⁻¹ e⁻ˣ/ᵝ / (Γ(α)βᵅ)</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                    <button class="calculator-card" data-kind="beta">
+                        <div class="card-top">
+                            <span class="card-icon pink">β</span>
+                            <span class="card-arrow">↗</span>
+                        </div>
+                        <h3>Distribusi Beta</h3>
+                        <p>Memodelkan nilai probabilitas atau proporsi dalam rentang nol hingga satu.</p>
+                        <div class="card-formula">f(x) = xᵅ⁻¹(1-x)ᵝ⁻¹ / B(α,β)</div>
+                        <span class="card-action">Buka Kalkulator →</span>
+                    </button>
+
+                </div>
+            </section>
+
+            <footer class="main-footer">
+                <div><strong>Probabilitas Lab</strong> — Statistical Learning Simulator</div>
+                <span>Website Pembelajaran Probabilitas</span>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- AREA KALKULATOR -->
+    <div class="modal-overlay" id="calculatorModal">
+        <div class="calculator-modal">
+            <div class="modal-header">
+                <div>
+                    <span class="section-tag">PROBABILITY CALCULATOR</span>
+                    <h2 id="modalTitle">Kalkulator</h2>
+                    <p id="modalDescription">Masukkan parameter perhitungan.</p>
+                </div>
+                <button class="close-modal" id="closeModal" type="button">×</button>
+            </div>
+
+            <form id="calculatorForm">
+                <div id="inputFields" class="input-grid"></div>
+                <button type="submit" class="calculate-button" id="calculateButton">
+                    Hitung Probabilitas <span>→</span>
+                </button>
+            </form>
+
+            <div id="resultArea" class="result-area" hidden>
+                <div class="result-heading">HASIL PERHITUNGAN</div>
+                <div class="result-value" id="resultValue">0</div>
+                <div class="result-percentage" id="resultPercentage">0%</div>
+                <div class="result-formula">
+                    <strong>Rumus / Keterangan</strong>
+                    <p id="resultFormula"></p>
+                </div>
+            </div>
+
+            <div id="errorMessage" class="error-message" hidden></div>
+        </div>
+    </div>
+
+</body>
+</html>
